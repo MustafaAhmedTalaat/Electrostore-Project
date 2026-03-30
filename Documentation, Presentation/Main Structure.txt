@@ -1,0 +1,34 @@
+ElectroShop/
+├── api/                          # Vercel serverless functions
+│   └── index.js                  # Main Express app (no app.listen)
+├── backend/                      # Local backend (reference)
+│   ├── data/
+│   │   ├── products.json         # 50 electronic products
+│   │   └── orders.json           # Stores placed orders (demo)
+├── frontend/                     # React + Vite frontend
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx        # Responsive navbar (Bootstrap + Offcanvas)
+│   │   │   ├── Footer.jsx        # Footer with social links & developer credit
+│   │   │   ├── ProductCard.jsx   # Product card with "View Details" & "Add to Cart"
+│   │   │   └── CartItem.jsx      # Single cart item row
+│   │   ├── contexts/
+│   │   │   └── CartContext.jsx   # Cart state (add, remove, update, persist)
+│   │   ├── pages/
+│   │   │   ├── Home.jsx          # Hero, categories, featured products, features
+│   │   │   ├── Products.jsx      # All products + category filter
+│   │   │   ├── ProductDetails.jsx# Single product view with quantity selector
+│   │   │   ├── Cart.jsx          # Cart page with edit/remove/total
+│   │   │   ├── Checkout.jsx      # Customer form, posts order to backend
+│   │   │   ├── AboutUs.jsx       # Story, mission, values, team, stats, testimonials
+│   │   │   ├── ContactUs.jsx     # Contact form (saves to localStorage)
+│   │   │   └── SearchResults.jsx # Displays search results (query from URL)
+│   │   ├── App.jsx               # Main routing (React Router)
+│   │   ├── main.jsx              # Entry point (imports Bootstrap CSS)
+│   │   └── index.css             # Global styles + responsive design
+│   ├── package.json
+│   └── vite.config.js            # Proxy for local development
+├── vercel.json                   # Vercel build & routing configuration
+├── package.json                  # Root build script (for Vercel)
+└── README.md                     # Project summary (optional)

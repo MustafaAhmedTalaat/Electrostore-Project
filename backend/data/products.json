@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "name": "Apple MacBook Pro 14\"",
+    "category": "Laptops",
+    "price": 1999,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400",
+    "description": "Apple M3 Pro chip, 16GB RAM, 512GB SSD, 14-inch Liquid Retina XDR display.",
+    "inStock": true
+  },
+  {
+    "id": 2,
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "Smartphones",
+    "price": 1199,
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400",
+    "description": "6.8-inch Dynamic AMOLED, 200MP camera, Snapdragon 8 Gen 3, 5000mAh battery.",
+    "inStock": true
+  },
+  {
+    "id": 3,
+    "name": "Sony WH-1000XM5 Headphones",
+    "category": "Audio",
+    "price": 399,
+    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400",
+    "description": "Wireless noise-canceling headphones, 30-hour battery life, superb sound quality.",
+    "inStock": true
+  },
+  {
+    "id": 4,
+    "name": "Logitech MX Master 3S",
+    "category": "Accessories",
+    "price": 99,
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400",
+    "description": "Wireless ergonomic mouse, 8K DPI, ultra-fast scrolling, USB-C.",
+    "inStock": true
+  },
+  {
+    "id": 5,
+    "name": "iPad Air 5th Gen",
+    "category": "Tablets",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400",
+    "description": "10.9-inch Liquid Retina, M1 chip, 64GB, supports Apple Pencil 2.",
+    "inStock": true
+  },
+  {
+    "id": 6,
+    "name": "ASUS ROG Strix G16",
+    "category": "Laptops",
+    "price": 1499,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400",
+    "description": "16-inch 165Hz, Intel i7-13650HX, RTX 4060, 16GB DDR5, 1TB SSD.",
+    "inStock": true
+  },
+  {
+    "id": 7,
+    "name": "Apple Watch Series 9",
+    "category": "Wearables",
+    "price": 429,
+    "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=400",
+    "description": "Always-On Retina display, S9 chip, 18-hour battery life, ECG app.",
+    "inStock": true
+  },
+  {
+    "id": 8,
+    "name": "Google Pixel 8 Pro",
+    "category": "Smartphones",
+    "price": 999,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400",
+    "description": "6.7-inch OLED, Google Tensor G3, 50MP camera, 7 years of updates.",
+    "inStock": true
+  },
+  {
+    "id": 9,
+    "name": "Bose QuietComfort 45",
+    "category": "Audio",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1615655471859-d8c99f6de858?w=400",
+    "description": "Acoustic noise cancelling, 22-hour battery, comfortable fit.",
+    "inStock": true
+  },
+  {
+    "id": 10,
+    "name": "Razer DeathAdder V3",
+    "category": "Accessories",
+    "price": 69,
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?w=400",
+    "description": "Lightweight ergonomic design, 30K DPI optical sensor, 5 buttons.",
+    "inStock": true
+  },
+  {
+    "id": 11,
+    "name": "Dell XPS 15",
+    "category": "Laptops",
+    "price": 1799,
+    "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400",
+    "description": "15.6-inch 3.5K OLED, Intel i9-13900H, 32GB RAM, 1TB SSD.",
+    "inStock": true
+  },
+  {
+    "id": 12,
+    "name": "OnePlus 12",
+    "category": "Smartphones",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=400",
+    "description": "6.82-inch AMOLED, Snapdragon 8 Gen 3, 5400mAh battery, 100W charging.",
+    "inStock": true
+  },
+  {
+    "id": 13,
+    "name": "Samsung Galaxy Tab S9 Ultra",
+    "category": "Tablets",
+    "price": 1199,
+    "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=400",
+    "description": "14.6-inch Super AMOLED, Snapdragon 8 Gen 2, S Pen included.",
+    "inStock": true
+  },
+  {
+    "id": 14,
+    "name": "Garmin Fenix 7X",
+    "category": "Wearables",
+    "price": 799,
+    "image": "https://images.unsplash.com/photo-1622737133809-d95047b9e673?w=400",
+    "description": "Solar charging, multi-band GPS, 28-day battery, rugged design.",
+    "inStock": true
+  },
+  {
+    "id": 15,
+    "name": "HyperX Cloud II Wireless",
+    "category": "Audio",
+    "price": 149,
+    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400",
+    "description": "7.1 surround sound, 30-hour battery, memory foam ear cushions.",
+    "inStock": true
+  },
+  {
+    "id": 16,
+    "name": "Apple Magic Keyboard",
+    "category": "Accessories",
+    "price": 99,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400",
+    "description": "Wireless, rechargeable, scissor mechanism, slim profile.",
+    "inStock": true
+  },
+  {
+    "id": 17,
+    "name": "Lenovo Legion 5 Pro",
+    "category": "Laptops",
+    "price": 1699,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400",
+    "description": "16-inch 165Hz, Ryzen 7 7745HX, RTX 4070, 32GB RAM.",
+    "inStock": true
+  },
+  {
+    "id": 18,
+    "name": "Xiaomi 13T Pro",
+    "category": "Smartphones",
+    "price": 699,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=400",
+    "description": "144Hz AMOLED, Dimensity 9200+, 120W charging, 50MP Leica camera.",
+    "inStock": true
+  },
+  {
+    "id": 19,
+    "name": "JBL Flip 6",
+    "category": "Audio",
+    "price": 129,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400",
+    "description": "Waterproof portable speaker, 12-hour battery, PartyBoost feature.",
+    "inStock": true
+  },
+  {
+    "id": 20,
+    "name": "Anker 737 Power Bank",
+    "category": "Accessories",
+    "price": 99,
+    "image": "https://images.unsplash.com/photo-1609592425140-2e9c6f0c5b8b?w=400",
+    "description": "24,000mAh, 140W output, smart digital display, charge laptops.",
+    "inStock": true
+  },
+  {
+    "id": 21,
+    "name": "Microsoft Surface Pro 9",
+    "category": "Tablets",
+    "price": 1099,
+    "image": "https://images.unsplash.com/photo-1585790050230-5dd28404ccb9?w=400",
+    "description": "13-inch PixelSense, Intel Evo i7, 16GB RAM, 256GB SSD.",
+    "inStock": true
+  },
+  {
+    "id": 22,
+    "name": "Fitbit Charge 6",
+    "category": "Wearables",
+    "price": 159,
+    "image": "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=400",
+    "description": "Daily readiness score, ECG, 7-day battery, GPS.",
+    "inStock": true
+  },
+  {
+    "id": 23,
+    "name": "SteelSeries Arctis Nova Pro",
+    "category": "Audio",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400",
+    "description": "Wireless, dual battery, active noise canceling, retractable mic.",
+    "inStock": true
+  },
+  {
+    "id": 24,
+    "name": "Corsair K70 RGB Pro",
+    "category": "Accessories",
+    "price": 169,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400",
+    "description": "Mechanical gaming keyboard, Cherry MX switches, aluminum frame.",
+    "inStock": true
+  },
+  {
+    "id": 25,
+    "name": "HP Spectre x360 16",
+    "category": "Laptops",
+    "price": 1599,
+    "image": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=400",
+    "description": "2-in-1 convertible, 16-inch OLED, Intel i7-13700H, 16GB RAM.",
+    "inStock": true
+  },
+  {
+    "id": 26,
+    "name": "Nothing Phone (2)",
+    "category": "Smartphones",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1616348436168-de43ad0db179?w=400",
+    "description": "Glyph interface, 6.7-inch OLED, Snapdragon 8+ Gen 1, 4700mAh.",
+    "inStock": true
+  },
+  {
+    "id": 27,
+    "name": "Sennheiser Momentum 4",
+    "category": "Audio",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1615655471859-d8c99f6de858?w=400",
+    "description": "60-hour battery, adaptive noise cancellation, superb sound.",
+    "inStock": true
+  },
+  {
+    "id": 28,
+    "name": "Elgato Stream Deck MK.2",
+    "category": "Accessories",
+    "price": 149,
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=400",
+    "description": "15 customizable LCD keys, programmable macros, for streamers.",
+    "inStock": true
+  },
+  {
+    "id": 29,
+    "name": "Acer Predator Helios 18",
+    "category": "Laptops",
+    "price": 2499,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=400",
+    "description": "18-inch 240Hz, Intel i9-13900HX, RTX 4090, 32GB RAM.",
+    "inStock": true
+  },
+  {
+    "id": 30,
+    "name": "iPhone 15 Pro Max",
+    "category": "Smartphones",
+    "price": 1199,
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=400",
+    "description": "6.7-inch Super Retina XDR, A17 Pro chip, 5x optical zoom, USB-C.",
+    "inStock": true
+  },
+  {
+    "id": 31,
+    "name": "Amazon Echo Dot (5th Gen)",
+    "category": "Smart Home",
+    "price": 49,
+    "image": "https://images.unsplash.com/photo-1558089687-f282ffcbc126?w=400",
+    "description": "Smart speaker with Alexa, improved sound, motion sensor.",
+    "inStock": true
+  },
+  {
+    "id": 32,
+    "name": "GoPro HERO12 Black",
+    "category": "Cameras",
+    "price": 399,
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=400",
+    "description": "5.3K video, 27MP photos, HyperSmooth 6.0, waterproof.",
+    "inStock": true
+  },
+  {
+    "id": 33,
+    "name": "Nintendo Switch OLED",
+    "category": "Gaming",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1578303512597-81e6cc8efb5f?w=400",
+    "description": "7-inch OLED screen, 64GB storage, enhanced audio, dock included.",
+    "inStock": true
+  },
+  {
+    "id": 34,
+    "name": "PlayStation 5 Slim",
+    "category": "Gaming",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400",
+    "description": "Ultra HD Blu-ray, 1TB SSD, DualSense wireless controller.",
+    "inStock": true
+  },
+  {
+    "id": 35,
+    "name": "Xbox Series X",
+    "category": "Gaming",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?w=400",
+    "description": "12 teraflops, 1TB SSD, 4K gaming, backward compatibility.",
+    "inStock": true
+  },
+  {
+    "id": 36,
+    "name": "DJI Mini 4 Pro",
+    "category": "Cameras",
+    "price": 759,
+    "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=400",
+    "description": "249g drone, 4K HDR video, 34-min flight time, omnidirectional sensing.",
+    "inStock": true
+  },
+  {
+    "id": 37,
+    "name": "Ring Video Doorbell 4",
+    "category": "Smart Home",
+    "price": 219,
+    "image": "https://images.unsplash.com/photo-1558002038-1055907df827?w=400",
+    "description": "1080p HD video, two-way talk, advanced motion detection.",
+    "inStock": true
+  },
+  {
+    "id": 38,
+    "name": "Canon EOS R50",
+    "category": "Cameras",
+    "price": 679,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400",
+    "description": "24.2MP APS-C, 4K video, Dual Pixel AF, compact mirrorless.",
+    "inStock": true
+  },
+  {
+    "id": 39,
+    "name": "TP-Link Deco XE75",
+    "category": "Networking",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400",
+    "description": "Wi-Fi 6E mesh system, coverage up to 5,500 sq ft, 6 streams.",
+    "inStock": true
+  },
+  {
+    "id": 40,
+    "name": "Seagate FireCuda 2TB",
+    "category": "Storage",
+    "price": 109,
+    "image": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?w=400",
+    "description": "External SSD, USB 3.2 Gen 2, 2000MB/s read, RGB lighting.",
+    "inStock": true
+  },
+  {
+    "id": 41,
+    "name": "Eero Pro 6E",
+    "category": "Networking",
+    "price": 249,
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=400",
+    "description": "Tri-band mesh router, covers 2,000 sq ft, 6 GHz band.",
+    "inStock": true
+  },
+  {
+    "id": 42,
+    "name": "Samsung 990 Pro 1TB",
+    "category": "Storage",
+    "price": 89,
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=400",
+    "description": "NVMe M.2 SSD, PCIe 4.0, 7450/6900 MB/s read/write, heatsink option.",
+    "inStock": true
+  },
+  {
+    "id": 43,
+    "name": "Raspberry Pi 5",
+    "category": "Computing",
+    "price": 79,
+    "image": "https://images.unsplash.com/photo-1629564625504-8f3ae07748f1?w=400",
+    "description": "Quad-core ARM Cortex-A76, 4GB RAM, dual 4K output.",
+    "inStock": true
+  },
+  {
+    "id": 44,
+    "name": "LG C3 OLED 65\"",
+    "category": "TV & Monitors",
+    "price": 1799,
+    "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=400",
+    "description": "4K Smart TV, 120Hz refresh rate, NVIDIA G-SYNC, a9 Gen6 AI processor.",
+    "inStock": true
+  },
+  {
+    "id": 45,
+    "name": "Samsung Odyssey G9",
+    "category": "TV & Monitors",
+    "price": 1299,
+    "image": "https://images.unsplash.com/photo-1616763355603-9752a640a53b?w=400",
+    "description": "49-inch curved QLED, 240Hz, 1ms response, HDR1000.",
+    "inStock": true
+  },
+  {
+    "id": 46,
+    "name": "Blue Yeti X",
+    "category": "Accessories",
+    "price": 169,
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=400",
+    "description": "USB microphone, four-capsule array, LED metering, Blue Voice effects.",
+    "inStock": true
+  },
+  {
+    "id": 47,
+    "name": "Meta Quest 3",
+    "category": "Gaming",
+    "price": 499,
+    "image": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=400",
+    "description": "Mixed reality headset, 4K+ display, 8GB RAM, color passthrough.",
+    "inStock": true
+  },
+  {
+    "id": 48,
+    "name": "ASUS ROG Ally",
+    "category": "Gaming",
+    "price": 599,
+    "image": "https://images.unsplash.com/photo-1684762355882-4d4b6b4b9e9d?w=400",
+    "description": "Handheld gaming PC, AMD Z1 Extreme, 7-inch 120Hz, Windows 11.",
+    "inStock": true
+  },
+  {
+    "id": 49,
+    "name": "Logitech StreamCam",
+    "category": "Cameras",
+    "price": 169,
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=400",
+    "description": "1080p 60fps webcam, USB-C, auto-focus, vertical video mode.",
+    "inStock": true
+  },
+  {
+    "id": 50,
+    "name": "Anker Nano Power Bank",
+    "category": "Accessories",
+    "price": 29,
+    "image": "https://images.unsplash.com/photo-1609592425140-2e9c6f0c5b8b?w=400",
+    "description": "5000mAh, built-in USB-C connector, compact design, 20W output.",
+    "inStock": true
+  }
+]
